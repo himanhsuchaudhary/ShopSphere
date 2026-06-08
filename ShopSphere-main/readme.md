@@ -72,10 +72,3 @@ Start the server
   npm run start
 ```
 
-## Contact  
-
-For inquiries or support related to **Shopsphere**, please reach out via:  
-
-- [💼 LinkedIn](https://www.linkedin.com/in/abhishek-9011-singh/)  
-
-Your feedback and suggestions are greatly appreciated! 🙌
